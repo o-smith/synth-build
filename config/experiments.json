@@ -1,0 +1,97 @@
+{
+  "smoke": {
+    "n_samples": 80,
+    "dim": 3,
+    "runs": 1,
+    "harrow_samples": 120,
+    "n_values": [
+      40,
+      80
+    ],
+    "n_continuation_runs": 1,
+    "student_t_nus": [
+      2.8
+    ],
+    "student_t_nu_sweep_runs": 1,
+    "student_t_selected_nus": [
+      2.8
+    ],
+    "student_t_K": 8,
+    "student_t_default_rho": 0.75,
+    "student_t_rho_values": [
+      0.0,
+      0.75
+    ],
+    "student_t_alpha": 0.1,
+    "student_t_mean_scale": 4.0,
+    "student_t_dim_values": [
+      5,
+      10
+    ],
+    "preprocessing": [
+      "log",
+      "physical"
+    ],
+    "timeout_s": 120,
+    "modern_timeout_s": 300,
+    "ipf_max_cells": 5000000,
+    "ipf_target_bins": 5,
+    "ipf_min_bins": 4
+  },
+  "paper": {
+    "n_samples": 1000,
+    "dim": 5,
+    "runs": 20,
+    "harrow_samples": 2000,
+    "n_values": [
+      100,
+      300,
+      1000,
+      3000
+    ],
+    "n_continuation_runs": 10,
+    "student_t_nus": [
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.2,
+      2.8,
+      3.5,
+      5.5,
+      10.0
+    ],
+    "student_t_nu_sweep_runs": 100,
+    "student_t_selected_nus": [
+      1.4,
+      2.8,
+      10.0
+    ],
+    "student_t_K": 8,
+    "student_t_default_rho": 0.75,
+    "student_t_rho_values": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "student_t_alpha": 0.1,
+    "student_t_mean_scale": 4.0,
+    "student_t_dim_values": [
+      4,
+      8,
+      12,
+      16
+    ],
+    "preprocessing": [
+      "log",
+      "physical"
+    ],
+    "timeout_s": 300,
+    "modern_timeout_s": 1800,
+    "ipf_max_cells": 25000000,
+    "ipf_target_bins": 5,
+    "ipf_min_bins": 4
+  }
+}

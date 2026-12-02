@@ -1,0 +1,26 @@
+{
+  "description": "Final numerical results and manually assembled figures for the paper and focused supplement.",
+  "files": {
+    "aggregate_decomposition_paper.csv": "0d46a2822a9f53e6732fc066f31c4536a76437d8b9f5f70385c3592c7d87878b",
+    "epc_targeting_paper.csv": "6b6f007b2b3f5dbba91248634ae75287bd484230a9df08b9691ee7da5cbb3376",
+    "framing/audit_scores.csv": "47aa478268e25fab9886202ae55181ed6fab27396b89b9ab1fb30054523dc330",
+    "framing/concentration_curves.csv": "96d8f8d43e05c213473b97ac4211a5e8e0b2920b5e66be72cc880ca54fb943cd",
+    "framing/concentration_summary.csv": "434e7d5e853a6af1703f97bf2479262612182ccc38965922ae4d104aee3f79de",
+    "framing/joint_counts.csv": "060781ccba5e785b6fda2d3e06939a8e75aa2fcd6589b5f84d1a74f45536b037",
+    "framing/tail_permutation.json": "aea94a9fcf2ebb66d902b48283da9040bc640746bdbb83b233ee995f740d761c",
+    "manual_figures/3dstock_overview.pdf": "11afdf61e1cf4bbda5d218585a63e92018ba10e7850294e3179d26d5b1deb5f6",
+    "manual_figures/harrow_vol_vs_area.pdf": "1d45ebf90bbc383a301874bd06979880e90c12a14f362280906f89bf591c044e",
+    "real_aggregate_paper.csv": "42092ed132aa71a28d2a8f0df597f49b30bc5bcdaac4ac9c9172024daeced84e",
+    "student_t_dim_continuation_paper.csv": "e29b723ec00894a3c945651cc719e8d864027d8e155773ea428011c23b7f37dd",
+    "student_t_n_continuation_paper.csv": "401294a4cf1324ddbe0f22199d158f070e077e87619fa39103ecf9db2577789c",
+    "student_t_nu_sweep_paper.csv": "538754556d5a45eda38c919bd1e6048d0d99256811441a647868cb535d73a62d",
+    "student_t_rho_continuation_paper.csv": "f6f8d33719e07a49f364acc256df5a0bd7d4019e241a8cb271e31026727d2f4e"
+  },
+  "inputs": {
+    "data/test_data/harrow.csv": "5513929bdf33e064dd68e5789924f2ed54b2a7290ca82cb63e7eb8353a4effb5",
+    "data/test_data/hospitality.parquet": "08fe2c9c116b568b921d3780ad04b3308c969714b17cc0a40fd0c9b63b63b55a",
+    "data/test_data/shop.parquet": "a52f50d2613a59523e7b8c3e9317f83d1a51458ada000c097bf23e3ecbc5c26c",
+    "data/test_data/subsample.csv": "67b874dfb4a97d909127934fbfac6bcc2144926da5de1e0b111591ed2934363c",
+    "data/test_data/warehouse.parquet": "ebeba928d8067cf0360e48dd34ca35b9469ade6d51404f3fde2256e20b3cb757"
+  }
+}

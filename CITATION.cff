@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+type: software
+title: synth-build
+authors:
+  - given-names: Olly
+    family-names: Smith
+repository-code: https://github.com/o-smith/synth-build
+license: MIT
+abstract: >-
+  Python code and notebooks for reproducing the synthetic building-stock benchmark,
+  including the experiments, figures and numerical summaries. The MIT licence
+  applies to the code and notebooks. The 3DStock input data retain their existing terms.

@@ -1,0 +1,37 @@
+{
+  "methods": {
+    "CTGAN": {
+      "params": {
+        "epochs": 100,
+        "batch_size": 50,
+        "pac": 1,
+        "embedding_dim": 128,
+        "generator_dim": [
+          64,
+          32
+        ],
+        "discriminator_dim": [
+          128,
+          128
+        ],
+        "verbose": false,
+        "cuda": false
+      }
+    },
+    "Transformer": {
+      "params": {
+        "min_bins": 2,
+        "max_bins": 50,
+        "d_model": 192,
+        "nhead": 4,
+        "num_layers": 3,
+        "batch_size": 32,
+        "epochs": 100,
+        "mask_prob": 0.45,
+        "lr": 0.0002,
+        "dropout": 0.1,
+        "verbose": false
+      }
+    }
+  }
+}
